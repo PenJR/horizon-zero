@@ -1,0 +1,24 @@
+[remap]
+
+importer="wav"
+type="AudioStreamWAV"
+uid="uid://7cpwi166feor"
+path="res://.godot/imported/FGHTClth_Anime Swing 3.wav-936ba368bd6ac48bba1d36c3f1e92aec.sample"
+
+[deps]
+
+source_file="res://assets/audio/Helton Yan's Old-School Shonen SFX/FGHTClth_Anime Swing 3.wav"
+dest_files=["res://.godot/imported/FGHTClth_Anime Swing 3.wav-936ba368bd6ac48bba1d36c3f1e92aec.sample"]
+
+[params]
+
+force/8_bit=false
+force/mono=false
+force/max_rate=false
+force/max_rate_hz=44100
+edit/trim=false
+edit/normalize=false
+edit/loop_mode=0
+edit/loop_begin=0
+edit/loop_end=-1
+compress/mode=2

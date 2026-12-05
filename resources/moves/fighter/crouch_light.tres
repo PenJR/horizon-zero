@@ -1,0 +1,25 @@
+[gd_resource type="Resource" script_class="CombatMoveData" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/combat/move_data.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+id = &"light"
+animation_name = &"attack"
+startup = 5
+active = 3
+recovery = 8
+damage = 30.0
+meter_gain_hit = 5.0
+meter_gain_block = 2.5
+hitstun = 14
+blockstun = 10
+hitstop = 6
+knockback = Vector2(220, 0)
+air_knockback = Vector2(220, -100)
+hit_type = 0
+hitbox_rect = Rect2(12, -42, 76, 28)
+cancel_into = Array[StringName]([&"medium", &"heavy", &"special", &"ex_special", &"super"])
+cancel_start_frame = 5
+cancel_end_frame = 20
+gravity_scale_after_hit = 1.0

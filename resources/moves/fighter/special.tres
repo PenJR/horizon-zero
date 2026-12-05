@@ -1,0 +1,28 @@
+[gd_resource type="Resource" script_class="CombatMoveData" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/combat/move_data.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+id = &"special"
+animation_name = &"special"
+startup = 14
+active = 6
+recovery = 22
+damage = 40.0
+meter_gain_hit = 8.0
+meter_gain_block = 4.0
+hitstun = 32
+blockstun = 20
+hitstop = 9
+knockback = Vector2(470, 0)
+air_knockback = Vector2(470, -260)
+hit_type = 1
+air_hit_type = 2
+is_special = true
+causes_knockdown = true
+cancel_into = Array[StringName]([&"super"])
+cancel_start_frame = 14
+cancel_end_frame = 35
+hitbox_rect = Rect2(2.5, -78, 125, 56)
+gravity_scale_after_hit = 1.1

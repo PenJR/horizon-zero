@@ -1,0 +1,30 @@
+[gd_resource type="Resource" script_class="CharacterStats" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/combat/character_stats.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+character_id = &"shooter"
+display_name = "Shooter"
+health = 900.0
+walk_speed = 235.0
+dash_speed = 650.0
+back_dash_speed = 430.0
+forward_dash_frames = 12
+back_dash_frames = 7
+jump_velocity = -540.0
+air_jump_velocity_multiplier = 0.8
+max_air_jumps = 1
+air_dash_enabled = true
+air_dash_speed = 590.0
+air_dash_frames = 9
+back_dash_invulnerable_frames = 9
+preferred_range = 410.0
+hurtbox_size = Vector2(32, 94)
+crouch_height_ratio = 0.62
+color = Color(1, 0.564706, 0.196078, 1)
+projectile_cooldown_frames = 30
+max_air_specials = 1
+charge_lv2_frames = 25
+charge_lv3_frames = 50
+charge_walk_speed_scale = 0.5

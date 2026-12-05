@@ -1,0 +1,18 @@
+[gd_resource type="Resource" script_class="CampaignAIProfile" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/campaign/ai_profile.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+difficulty_name = "Easy"
+behavior_style = "rushdown"
+reaction_frames = 30
+block_chance = 0.05
+combo_usage = 0.15
+aggression = 0.45
+special_usage = 0.05
+dodge_chance = 0.05
+whiff_punish_chance = 0.05
+anti_air_chance = 0.1
+charge_usage = 0.0
+max_charge_level = 1

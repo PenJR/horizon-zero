@@ -1,0 +1,18 @@
+[gd_resource type="Resource" script_class="CampaignLevelDef" load_steps=3 format=3]
+
+[ext_resource type="Script" path="res://scripts/campaign/level_def.gd" id="1"]
+[ext_resource type="Resource" path="res://resources/campaign/ai_skilled.tres" id="2"]
+
+[resource]
+script = ExtResource("1")
+level_no = 3
+opponent = "Rook"
+opponent_character = "fighter"
+stage = 2
+ai_profile = ExtResource("2")
+round_time = 60.0
+rounds_to_win = 2
+modifier = "Guard specialist"
+goal_text = "Defeat Rook in 60 seconds."
+opponent_health = 1150.0
+opponent_color = Color(0.424, 0.886, 0.678, 1)

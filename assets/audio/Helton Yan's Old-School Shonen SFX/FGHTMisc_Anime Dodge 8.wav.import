@@ -1,0 +1,24 @@
+[remap]
+
+importer="wav"
+type="AudioStreamWAV"
+uid="uid://cqv1w1eijq3pn"
+path="res://.godot/imported/FGHTMisc_Anime Dodge 8.wav-691ec7aa501cbfa4bd25e913e6380db9.sample"
+
+[deps]
+
+source_file="res://assets/audio/Helton Yan's Old-School Shonen SFX/FGHTMisc_Anime Dodge 8.wav"
+dest_files=["res://.godot/imported/FGHTMisc_Anime Dodge 8.wav-691ec7aa501cbfa4bd25e913e6380db9.sample"]
+
+[params]
+
+force/8_bit=false
+force/mono=false
+force/max_rate=false
+force/max_rate_hz=44100
+edit/trim=false
+edit/normalize=false
+edit/loop_mode=0
+edit/loop_begin=0
+edit/loop_end=-1
+compress/mode=2

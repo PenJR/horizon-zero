@@ -1,0 +1,22 @@
+[gd_resource type="Resource" script_class="CombatMoveSet" load_steps=9 format=3]
+
+[ext_resource type="Script" path="res://scripts/combat/move_set.gd" id="1"]
+[ext_resource type="Resource" path="res://resources/moves/fighter/light.tres" id="2"]
+[ext_resource type="Resource" path="res://resources/moves/fighter/medium.tres" id="3"]
+[ext_resource type="Resource" path="res://resources/moves/fighter/heavy.tres" id="4"]
+[ext_resource type="Resource" path="res://resources/moves/fighter/special.tres" id="5"]
+[ext_resource type="Resource" path="res://resources/moves/fighter/ex_special.tres" id="6"]
+[ext_resource type="Resource" path="res://resources/moves/fighter/super.tres" id="7"]
+[ext_resource type="Resource" path="res://resources/moves/fighter/crouch_light.tres" id="8"]
+
+[resource]
+script = ExtResource("1")
+moves = {
+&"light": ExtResource("2"),
+&"medium": ExtResource("3"),
+&"heavy": ExtResource("4"),
+&"special": ExtResource("5"),
+&"ex_special": ExtResource("6"),
+&"super": ExtResource("7"),
+&"crouch_light": ExtResource("8")
+}

@@ -1,0 +1,41 @@
+[gd_scene load_steps=7 format=3 uid="uid://vaacyesn5h1x"]
+
+[ext_resource type="Script" uid="uid://c8t6gjnfal8ns" path="res://scripts/fighters/fighter.gd" id="1"]
+[ext_resource type="Resource" path="res://resources/characters/fighter/move_set.tres" id="2"]
+[ext_resource type="Resource" path="res://resources/combat/combat_rules.tres" id="3"]
+[ext_resource type="Resource" path="res://resources/characters/fighter/stats.tres" id="4"]
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_body"]
+radius = 21.0
+height = 94.0
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_attack"]
+size = Vector2(68, 42)
+
+[node name="Fighter" type="CharacterBody2D" unique_id=1597365685]
+script = ExtResource("1")
+move_set = ExtResource("2")
+combat_rules = ExtResource("3")
+character_stats = ExtResource("4")
+
+[node name="BodyShape" type="CollisionShape2D" parent="." unique_id=1636105720]
+position = Vector2(0, -47)
+shape = SubResource("CapsuleShape2D_body")
+
+[node name="HitArea" type="Area2D" parent="." unique_id=1748161472]
+collision_layer = 2
+
+[node name="AttackShape" type="CollisionShape2D" parent="HitArea" unique_id=1665376997]
+shape = SubResource("RectangleShape2D_attack")
+disabled = true
+
+[node name="PlaceholderVisual" type="ColorRect" parent="."]
+z_index = -1
+offset_left = -21.0
+offset_top = -94.0
+offset_right = 21.0
+mouse_filter = 2
+color = Color(0.219608, 0.662745, 1, 1)
+
+[node name="PixelSprite" type="AnimatedSprite2D" parent="."]
+z_index = 1

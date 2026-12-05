@@ -1,0 +1,18 @@
+[gd_resource type="Resource" script_class="CampaignAIProfile" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/campaign/ai_profile.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+difficulty_name = "Skilled"
+behavior_style = "rushdown"
+reaction_frames = 16
+block_chance = 0.35
+combo_usage = 0.5
+aggression = 0.68
+special_usage = 0.3
+dodge_chance = 0.2
+whiff_punish_chance = 0.45
+anti_air_chance = 0.5
+charge_usage = 0.35
+max_charge_level = 2

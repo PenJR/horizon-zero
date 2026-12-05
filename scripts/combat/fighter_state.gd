@@ -1,0 +1,23 @@
+class_name FighterState
+extends RefCounted
+
+enum State {
+	IDLE,
+	WALK,
+	DASH,
+	CROUCH,
+	JUMP,
+	AIR_ATTACK,
+	ATTACK_STARTUP,
+	ATTACK_ACTIVE,
+	ATTACK_RECOVERY,
+	BLOCK,
+	HITSTUN,
+	BLOCKSTUN,
+	KNOCKDOWN,
+	GETUP,
+	DODGE,
+	DEAD,
+	AIRBORNE_HITSTUN,
+	CHARGING
+}

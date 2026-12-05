@@ -1,0 +1,24 @@
+[remap]
+
+importer="wav"
+type="AudioStreamWAV"
+uid="uid://ba172l3xllv5l"
+path="res://.godot/imported/FGHTMisc_Anime Jump 5.wav-7da89edf2a2378aefc8fe6f34f6ba6a0.sample"
+
+[deps]
+
+source_file="res://assets/audio/Helton Yan's Old-School Shonen SFX/FGHTMisc_Anime Jump 5.wav"
+dest_files=["res://.godot/imported/FGHTMisc_Anime Jump 5.wav-7da89edf2a2378aefc8fe6f34f6ba6a0.sample"]
+
+[params]
+
+force/8_bit=false
+force/mono=false
+force/max_rate=false
+force/max_rate_hz=44100
+edit/trim=false
+edit/normalize=false
+edit/loop_mode=0
+edit/loop_begin=0
+edit/loop_end=-1
+compress/mode=2

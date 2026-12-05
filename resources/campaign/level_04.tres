@@ -1,0 +1,18 @@
+[gd_resource type="Resource" script_class="CampaignLevelDef" load_steps=3 format=3]
+
+[ext_resource type="Script" path="res://scripts/campaign/level_def.gd" id="1"]
+[ext_resource type="Resource" path="res://resources/campaign/ai_aggressive.tres" id="2"]
+
+[resource]
+script = ExtResource("1")
+level_no = 4
+opponent = "Nyx"
+opponent_character = "shooter"
+stage = 3
+ai_profile = ExtResource("2")
+round_time = 50.0
+rounds_to_win = 2
+modifier = "No time to breathe"
+goal_text = "Defeat Nyx before the 50-second timer expires."
+opponent_health = 900.0
+opponent_color = Color(1, 0.564706, 0.196078, 1)

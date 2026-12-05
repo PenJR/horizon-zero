@@ -1,0 +1,18 @@
+[gd_resource type="Resource" script_class="CampaignLevelDef" load_steps=3 format=3]
+
+[ext_resource type="Script" path="res://scripts/campaign/level_def.gd" id="1"]
+[ext_resource type="Resource" path="res://resources/campaign/ai_easy.tres" id="2"]
+
+[resource]
+script = ExtResource("1")
+level_no = 1
+opponent = "Vex"
+opponent_character = "fighter"
+stage = 0
+ai_profile = ExtResource("2")
+round_time = 60.0
+rounds_to_win = 1
+modifier = "First blood"
+goal_text = "Defeat Vex in 60 seconds."
+opponent_health = 1000.0
+opponent_color = Color(0.914, 0.784, 0.365, 1)

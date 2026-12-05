@@ -1,0 +1,35 @@
+[gd_resource type="Resource" script_class="CombatMoveData" format=3 uid="uid://beoxhkkmjkdbo"]
+
+[ext_resource type="Script" uid="uid://clpj8r066jvpe" path="res://scripts/combat/move_data.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+id = &"special"
+startup = 14
+active = 7
+recovery = 36
+damage = 92.0
+meter_gain_hit = 8.0
+meter_gain_block = 4.0
+hitstun = 36
+blockstun = 22
+hitstop = 12
+air_knockback = Vector2(460, -320)
+ground_knockback = Vector2(460, 0)
+launch_velocity = Vector2(150, -900)
+block_pushback = 260.0
+attacker_block_pushback = 130.0
+hit_type = 2
+is_launcher = true
+is_special = true
+is_projectile = true
+projectile_speed = 1050.0
+projectile_lifetime_frames = 180
+projectile_size = Vector2(58, 28)
+projectile_pierce = true
+hitbox_rect = Rect2(0, -72, 46, 20)
+cancel_into = Array[StringName]([&"super"])
+cancel_start_frame = 14
+cancel_end_frame = 42
+cooldown_frames = 30
+extra_recovery_frames = 20

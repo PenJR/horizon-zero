@@ -1,0 +1,18 @@
+[gd_resource type="Resource" script_class="CampaignAIProfile" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/campaign/ai_profile.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+difficulty_name = "Aggressive"
+behavior_style = "zoner"
+reaction_frames = 12
+block_chance = 0.48
+combo_usage = 0.72
+aggression = 0.82
+special_usage = 0.55
+dodge_chance = 0.3
+whiff_punish_chance = 0.55
+anti_air_chance = 0.65
+charge_usage = 0.5
+max_charge_level = 2

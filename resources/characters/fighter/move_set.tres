@@ -1,0 +1,386 @@
+[gd_resource type="Resource" script_class="CombatMoveSet" format=3 uid="uid://blway6df262w0"]
+
+[ext_resource type="Script" uid="uid://bprnbyk6vac1m" path="res://scripts/combat/move_set.gd" id="1"]
+[ext_resource type="Script" uid="uid://clpj8r066jvpe" path="res://scripts/combat/move_data.gd" id="2"]
+[ext_resource type="Resource" uid="uid://d0xufosqnpuw7" path="res://resources/moves/fighter/special_lv2.tres" id="ChargedLv2"]
+[ext_resource type="Resource" uid="uid://c8khko1w6kra0" path="res://resources/moves/fighter/special_lv3.tres" id="ChargedLv3"]
+
+[sub_resource type="Resource" id="Light"]
+script = ExtResource("2")
+id = &"light"
+startup = 4
+active = 3
+recovery = 8
+damage = 32.0
+meter_gain_hit = 5.0
+meter_gain_block = 2.5
+hitstun = 16
+blockstun = 10
+hitstop = 6
+knockback = Vector2(180, 0)
+air_knockback = Vector2(190, -110)
+ground_knockback = Vector2(180, 0)
+block_pushback = 90.0
+attacker_block_pushback = 45.0
+hitbox_rect = Rect2(8, -68, 60, 30)
+cancel_into = Array[StringName]([&"light", &"medium", &"heavy", &"special", &"ex_special", &"super"])
+cancel_start_frame = 4
+cancel_end_frame = 18
+
+[sub_resource type="Resource" id="Medium"]
+script = ExtResource("2")
+id = &"medium"
+startup = 7
+active = 4
+recovery = 11
+damage = 55.0
+meter_gain_hit = 8.0
+meter_gain_block = 4.0
+hitstun = 20
+blockstun = 13
+hitstop = 8
+knockback = Vector2(320, 0)
+air_knockback = Vector2(250, -145)
+ground_knockback = Vector2(320, 0)
+block_pushback = 140.0
+attacker_block_pushback = 70.0
+hitbox_rect = Rect2(12, -74, 82, 38)
+cancel_into = Array[StringName]([&"heavy", &"special", &"ex_special", &"super"])
+cancel_start_frame = 7
+cancel_end_frame = 21
+
+[sub_resource type="Resource" id="Heavy"]
+script = ExtResource("2")
+id = &"heavy"
+startup = 11
+active = 4
+recovery = 17
+damage = 86.0
+meter_gain_hit = 12.0
+meter_gain_block = 6.0
+hitstun = 27
+blockstun = 16
+hitstop = 10
+knockback = Vector2(520, 0)
+air_knockback = Vector2(300, -390)
+ground_knockback = Vector2(520, 0)
+block_pushback = 220.0
+attacker_block_pushback = 110.0
+hit_type = 2
+hitbox_rect = Rect2(8, -82, 88, 52)
+cancel_into = Array[StringName]([&"special", &"ex_special", &"super"])
+cancel_start_frame = 11
+cancel_end_frame = 24
+
+[sub_resource type="Resource" id="CrouchLight"]
+script = ExtResource("2")
+id = &"light"
+startup = 5
+active = 3
+recovery = 9
+damage = 30.0
+meter_gain_hit = 5.0
+meter_gain_block = 2.5
+hitstun = 15
+blockstun = 10
+hitstop = 6
+knockback = Vector2(180, 0)
+ground_knockback = Vector2(180, 0)
+block_pushback = 90.0
+attacker_block_pushback = 45.0
+hit_type = 0
+hitbox_rect = Rect2(8, -34, 66, 24)
+cancel_into = Array[StringName]([&"light", &"medium", &"heavy", &"special", &"ex_special", &"super"])
+cancel_start_frame = 5
+cancel_end_frame = 18
+
+[sub_resource type="Resource" id="CrouchMedium"]
+script = ExtResource("2")
+id = &"medium"
+startup = 8
+active = 4
+recovery = 13
+damage = 53.0
+meter_gain_hit = 8.0
+meter_gain_block = 4.0
+hitstun = 20
+blockstun = 13
+hitstop = 8
+knockback = Vector2(320, 0)
+ground_knockback = Vector2(320, 0)
+block_pushback = 140.0
+attacker_block_pushback = 70.0
+hit_type = 0
+hitbox_rect = Rect2(12, -42, 84, 30)
+cancel_into = Array[StringName]([&"heavy", &"special", &"ex_special", &"super"])
+cancel_start_frame = 8
+cancel_end_frame = 22
+
+[sub_resource type="Resource" id="CrouchHeavy"]
+script = ExtResource("2")
+id = &"heavy"
+startup = 12
+active = 4
+recovery = 18
+damage = 82.0
+meter_gain_hit = 12.0
+meter_gain_block = 6.0
+hitstun = 28
+blockstun = 16
+hitstop = 10
+knockback = Vector2(520, 0)
+air_knockback = Vector2(280, -420)
+ground_knockback = Vector2(520, 0)
+block_pushback = 220.0
+attacker_block_pushback = 110.0
+hit_type = 0
+hitbox_rect = Rect2(8, -50, 90, 40)
+cancel_into = Array[StringName]([&"special", &"ex_special", &"super"])
+cancel_start_frame = 12
+cancel_end_frame = 26
+
+[sub_resource type="Resource" id="AirLight"]
+script = ExtResource("2")
+id = &"light"
+startup = 4
+active = 3
+recovery = 9
+damage = 30.0
+meter_gain_hit = 5.0
+meter_gain_block = 2.5
+hitstun = 16
+blockstun = 11
+hitstop = 6
+knockback = Vector2(180, 0)
+air_knockback = Vector2(180, 90)
+ground_knockback = Vector2(180, 0)
+block_pushback = 90.0
+attacker_block_pushback = 45.0
+hit_type = 2
+hitbox_rect = Rect2(8, -62, 64, 34)
+cancel_into = Array[StringName]([&"medium", &"heavy", &"special", &"ex_special", &"super"])
+cancel_start_frame = 4
+cancel_end_frame = 17
+
+[sub_resource type="Resource" id="AirMedium"]
+script = ExtResource("2")
+id = &"medium"
+startup = 6
+active = 4
+recovery = 11
+damage = 48.0
+meter_gain_hit = 8.0
+meter_gain_block = 4.0
+hitstun = 20
+blockstun = 13
+hitstop = 8
+knockback = Vector2(320, 0)
+air_knockback = Vector2(225, 125)
+ground_knockback = Vector2(320, 0)
+block_pushback = 140.0
+attacker_block_pushback = 70.0
+hit_type = 2
+hitbox_rect = Rect2(10, -66, 80, 38)
+cancel_into = Array[StringName]([&"heavy", &"special", &"ex_special", &"super"])
+cancel_start_frame = 6
+cancel_end_frame = 20
+
+[sub_resource type="Resource" id="AirHeavy"]
+script = ExtResource("2")
+id = &"heavy"
+startup = 8
+active = 4
+recovery = 14
+damage = 70.0
+meter_gain_hit = 12.0
+meter_gain_block = 6.0
+hitstun = 25
+blockstun = 15
+hitstop = 9
+knockback = Vector2(520, 0)
+air_knockback = Vector2(260, 160)
+ground_knockback = Vector2(520, 0)
+block_pushback = 220.0
+attacker_block_pushback = 110.0
+hit_type = 2
+causes_knockdown = true
+hitbox_rect = Rect2(7, -70, 88, 46)
+cancel_into = Array[StringName]([&"special", &"ex_special", &"super"])
+cancel_start_frame = 8
+cancel_end_frame = 22
+
+[sub_resource type="Resource" id="Special"]
+script = ExtResource("2")
+id = &"special"
+startup = 12
+active = 5
+recovery = 18
+damage = 65.0
+meter_gain_hit = 8.0
+meter_gain_block = 4.0
+hitstun = 28
+blockstun = 18
+hitstop = 9
+knockback = Vector2(420, 0)
+air_knockback = Vector2(420, -180)
+ground_knockback = Vector2(420, 0)
+block_pushback = 180.0
+attacker_block_pushback = 90.0
+is_special = true
+lunge_speed = 520.0
+hitbox_rect = Rect2(10, -72, 96, 42)
+cancel_into = Array[StringName]([&"super"])
+cancel_start_frame = 12
+cancel_end_frame = 28
+cooldown_frames = 42
+charged_lv2 = ExtResource("ChargedLv2")
+charged_lv3 = ExtResource("ChargedLv3")
+
+[sub_resource type="Resource" id="ForwardSpecial"]
+script = ExtResource("2")
+id = &"special"
+startup = 10
+active = 6
+recovery = 20
+damage = 72.0
+meter_gain_hit = 8.0
+meter_gain_block = 4.0
+hitstun = 30
+blockstun = 18
+hitstop = 10
+air_knockback = Vector2(520, -220)
+ground_knockback = Vector2(520, 0)
+block_pushback = 190.0
+attacker_block_pushback = 95.0
+is_special = true
+lunge_speed = 620.0
+hitbox_rect = Rect2(10, -72, 118, 42)
+cancel_into = Array[StringName]([&"super"])
+cancel_start_frame = 10
+cancel_end_frame = 30
+cooldown_frames = 42
+extra_recovery_frames = 14
+
+[sub_resource type="Resource" id="BackSpecial"]
+script = ExtResource("2")
+id = &"special"
+startup = 6
+active = 5
+recovery = 16
+damage = 58.0
+meter_gain_hit = 8.0
+meter_gain_block = 4.0
+hitstun = 24
+blockstun = 16
+hitstop = 8
+ground_knockback = Vector2(380, 0)
+launch_velocity = Vector2(120, -700)
+block_pushback = 170.0
+attacker_block_pushback = 85.0
+hit_type = 2
+is_launcher = true
+is_special = true
+lunge_speed = 320.0
+hitbox_rect = Rect2(8, -68, 86, 58)
+cancel_into = Array[StringName]([&"super"])
+cancel_start_frame = 6
+cancel_end_frame = 24
+cooldown_frames = 42
+extra_recovery_frames = 10
+
+[sub_resource type="Resource" id="AirSpecial"]
+script = ExtResource("2")
+id = &"special"
+startup = 8
+active = 5
+recovery = 16
+damage = 62.0
+meter_gain_hit = 8.0
+meter_gain_block = 4.0
+hitstun = 26
+blockstun = 16
+hitstop = 8
+air_knockback = Vector2(360, -260)
+ground_knockback = Vector2(360, 0)
+block_pushback = 170.0
+attacker_block_pushback = 85.0
+hit_type = 2
+is_special = true
+lunge_speed = 420.0
+hitbox_rect = Rect2(8, -68, 80, 58)
+cancel_into = Array[StringName]([&"super"])
+cancel_start_frame = 8
+cancel_end_frame = 24
+cooldown_frames = 42
+
+[sub_resource type="Resource" id="ExSpecial"]
+script = ExtResource("2")
+id = &"ex_special"
+startup = 7
+active = 6
+recovery = 21
+damage = 100.0
+hitstun = 36
+blockstun = 21
+hitstop = 11
+knockback = Vector2(460, -260)
+air_knockback = Vector2(460, -390)
+ground_knockback = Vector2(460, 0)
+launch_velocity = Vector2(150, -900)
+block_pushback = 220.0
+attacker_block_pushback = 110.0
+hit_type = 2
+is_launcher = true
+is_special = true
+hitbox_rect = Rect2(4, -86, 74, 76)
+cancel_into = Array[StringName]([&"super"])
+cancel_start_frame = 7
+cancel_end_frame = 22
+meter_cost = 50.0
+invuln_frames = Vector2i(1, 7)
+cooldown_frames = 66
+
+[sub_resource type="Resource" id="Super"]
+script = ExtResource("2")
+id = &"super"
+startup = 5
+active = 19
+recovery = 30
+damage = 50.0
+hitstun = 36
+blockstun = 24
+hitstop = 5
+knockback = Vector2(360, 0)
+air_knockback = Vector2(360, -160)
+ground_knockback = Vector2(360, 0)
+block_pushback = 240.0
+attacker_block_pushback = 120.0
+causes_knockdown = true
+is_special = true
+multi_hit_count = 5
+hitbox_rect = Rect2(8, -76, 110, 50)
+meter_cost = 100.0
+cooldown_frames = 66
+extra_recovery_frames = 18
+
+[resource]
+script = ExtResource("1")
+moves = {
+&"air_heavy": SubResource("AirHeavy"),
+&"air_light": SubResource("AirLight"),
+&"air_medium": SubResource("AirMedium"),
+&"air_special": SubResource("AirSpecial"),
+&"back_special": SubResource("BackSpecial"),
+&"charged_lv2": ExtResource("ChargedLv2"),
+&"charged_lv3": ExtResource("ChargedLv3"),
+&"crouch_heavy": SubResource("CrouchHeavy"),
+&"crouch_light": SubResource("CrouchLight"),
+&"crouch_medium": SubResource("CrouchMedium"),
+&"ex_special": SubResource("ExSpecial"),
+&"forward_special": SubResource("ForwardSpecial"),
+&"heavy": SubResource("Heavy"),
+&"light": SubResource("Light"),
+&"medium": SubResource("Medium"),
+&"special": SubResource("Special"),
+&"super": SubResource("Super")
+}

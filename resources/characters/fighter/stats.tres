@@ -1,0 +1,30 @@
+[gd_resource type="Resource" script_class="CharacterStats" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/combat/character_stats.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+character_id = &"fighter"
+display_name = "Fighter"
+health = 1000.0
+walk_speed = 310.0
+dash_speed = 760.0
+back_dash_speed = 540.0
+forward_dash_frames = 12
+back_dash_frames = 10
+jump_velocity = -575.0
+air_jump_velocity_multiplier = 0.82
+max_air_jumps = 1
+air_dash_enabled = true
+air_dash_speed = 660.0
+air_dash_frames = 10
+back_dash_invulnerable_frames = 6
+preferred_range = 125.0
+hurtbox_size = Vector2(58, 94)
+crouch_height_ratio = 0.62
+color = Color(0.219608, 0.662745, 1, 1)
+projectile_cooldown_frames = 0
+max_air_specials = 1
+charge_lv2_frames = 25
+charge_lv3_frames = 50
+charge_walk_speed_scale = 0.5
